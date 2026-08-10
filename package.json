@@ -1,0 +1,23 @@
+{
+  "name": "tollbooth-backend",
+  "version": "1.0.0",
+  "description": "TollBooth — x402 micropayment gateway for AI agents, settled on Algorand TestNet.",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "demo:roast": "node client/demo-client.js roast-commit",
+    "demo:regex": "node client/demo-client.js regex-builder",
+    "demo:review": "node client/demo-client.js full-code-review"
+  },
+  "keywords": ["x402", "algorand", "usdc", "micropayments", "ai-agents"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "algosdk": "^3.6.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
